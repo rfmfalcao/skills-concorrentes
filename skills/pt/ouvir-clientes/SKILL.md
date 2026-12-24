@@ -46,7 +46,7 @@ Para cada fala, guarde: trecho curto, link, data, tipo de fonte e quem parece se
 - **Aspas** só depois de conferir o trecho no texto original da página, ou quando a pessoa colou o texto. Leitores automáticos resumem e trocam palavras.
 - **Sem conferência**, conte com as suas palavras, sem aspas, e marque "paráfrase". Conta para a régua se a página foi aberta.
 - **Resumo de busca** não conta para a régua.
-- **Só conta quem decide a compra** no caso. Na Hotmart, por exemplo, o produtor conta e o aluno não. Basta o conteúdo mostrar que ela usa o produto no próprio negócio ou na própria tarefa. Se nem isso der para saber, não conte. Porte desconhecido vai para "Limites".
+- **Só conta quem decide a compra** no caso. Na Hotmart, por exemplo, o produtor conta e o aluno não. Se o produto é feito só para quem compra, conte toda queixa de uso, mesmo curta, salvo sinal contrário. Se ele atende os dois lados, conte só quando o texto mostrar de que lado a pessoa está. Porte desconhecido vai para "Limites".
 - Não copie nome, telefone, e-mail ou número de pedido. Link para a página geral do produto pode. Se ele leva direto à fala de uma pessoa identificada, cite só o site e a data.
 - Deixe fora quem trabalha na empresa avaliada ou no site de avaliação.
 - A mesma pessoa em dois lugares conta uma vez.
@@ -58,13 +58,13 @@ Dê ao grupo o nome do que a pessoa quer conseguir, não do recurso. "Saber se v
 
 Dê a cada grupo uma força:
 
-- **Repetida:** 5 ou mais pessoas com queixa ou falta, em 2 ou mais tipos de fonte, com ao menos 2 pessoas no segundo. Pelo menos 3 falaram nos últimos 24 meses; as mais antigas só completam as 5.
+- **Repetida:** 5 ou mais pessoas com queixa ou falta, em 2 ou mais tipos de fonte, com ao menos 2 pessoas no segundo tipo. Pelo menos 3 falaram nos últimos 24 meses; as mais antigas só completam as 5.
 - **Concentrada:** 5 ou mais pessoas, mas falta alguma das outras condições.
 - **Isolada:** de 1 a 4 pessoas.
 
 Elogio entra em outra lista: mostra o que já está resolvido, não o que falta. Elogio genérico ("recomendo!") não entra em nenhuma.
 
-Junte falas pelo resultado que a pessoa quer, não pela causa do defeito. "O lembrete não chega" e "tenho que mandar um por um" são a mesma necessidade: que o cliente seja avisado sem trabalho. "Quero relatório" e "quero cobrar" são duas. Uma pessoa pode aparecer em dois grupos se falou das duas coisas. Explique em uma linha por que juntou.
+Junte falas pelo resultado que a pessoa quer, não pela causa do defeito. "O lembrete não chega" e "tenho que mandar um por um" são a mesma necessidade: que o cliente seja avisado sem trabalho. "Não sei se o cliente viu" e "não sei se ele aprovou" também são uma só: saber a resposta do cliente. "Quero relatório" e "quero cobrar" são duas. Uma pessoa pode aparecer em dois grupos se falou das duas coisas. Explique em uma linha por que juntou.
 
 Conte só o que você leu. Se parou em 20 avaliações, escreva "7 das 20 lidas", nunca uma porcentagem de todos os clientes.
 
@@ -94,7 +94,7 @@ Data: [dd/mm/aaaa] · Produto: [nome] · Decisão: [validar, posicionar ou const
 ## O que os clientes querem
 ### [Necessidade]
 Força: [repetida, concentrada ou isolada], [n] pessoas em [fontes], [n] nos últimos 24 meses
-> "[fala conferida]" ou [paráfrase, sem aspas] ([fonte, data](link))
+> "[fala conferida]" ou [paráfrase, sem aspas] ([fonte, data](link), ou só site, produto e data se a fala foi colada)
 Leitura: [sua interpretação]
 
 ## O que já funciona bem

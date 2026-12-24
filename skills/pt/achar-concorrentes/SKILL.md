@@ -39,9 +39,9 @@ Faça ao menos uma busca por caminho. Depois, pare quando duas seguidas só repe
 
 ## 3. Confirme antes de listar
 
-Para cada candidato, abra o site oficial ou a página da loja e confirme três coisas: existe e está ativo, atende esse cliente e resolve essa tarefa. O que só apareceu em lista de terceiros vai para "Não confirmados". Se a página abre, mas não dá para saber se a oferta está ativa, liste com essa ressalva.
+Para cada candidato, abra o site oficial ou a página da loja e confirme três coisas: existe e está ativo, atende esse cliente e resolve essa tarefa. O que só apareceu em lista de terceiros vai para "Não confirmados". Se a página abre, mas não dá para saber se a oferta está ativa, liste com essa ressalva. Abra até 15 páginas, começando pelos nomes que mais se repetiram nas buscas.
 
-Substituto manual e "não resolver" não têm site oficial. Confirme com pesquisa do setor, Sebrae, órgão público ou relato de quem faz assim.
+Substituto manual e "não resolver" não têm site oficial. Confirme com pesquisa do setor, Sebrae, órgão público ou relato de quem faz assim. Se só rivais falam dele, pode entrar no topo com a marca **a confirmar**, porque eles têm interesse em pintar o hábito como problema.
 
 Atende o Brasil? Procure preço em real, site em português, suporte local ou nota fiscal. Um rival estrangeiro sem nada disso pode entrar, com essa ressalva.
 
@@ -84,7 +84,7 @@ Data: [dd/mm/aaaa] · Decisão: [validar, posicionar ou construir]
 [Lista das buscas e motivo da parada.]
 ```
 
-Antes de fechar o topo, veja rapidamente o preço e a função principal dos finalistas. Escolha pela chance de o cliente trocar um pelo outro, não pelo tamanho da empresa. Inclua um substituto manual entre eles sempre que houver prova de que é o hábito atual.
+Antes de fechar o topo, veja rapidamente o preço e a função principal dos finalistas. Escolha pela chance de o cliente trocar um pelo outro, não pelo tamanho da empresa. Entre parecidos, prefira, nesta ordem: quem promete a mesma diferença do produto, quem atende o mesmo porte de cliente e quem tem preço mais próximo. Inclua um substituto manual entre eles sempre que houver prova de que é o hábito atual.
 
 ## O que esta skill não conclui
 

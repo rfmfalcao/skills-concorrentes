@@ -6,7 +6,7 @@ Three skills that help Claude research competitors in Brazil and help you decide
 
 | Skill | Question it answers | Delivers |
 |---|---|---|
-| [find-competitors](skills/en/find-competitors/SKILL.md) | What do I really compete with? | A map of rivals, spreadsheets, WhatsApp and "living with it" |
+| [find-competitors](skills/en/find-competitors/SKILL.md) | What do I really compete with? | A map of rivals, spreadsheets, WhatsApp and "doing nothing" |
 | [profile-competitors](skills/en/profile-competitors/SKILL.md) | What do they promise and charge? | Comparable profiles, with prices in reais, links and dates |
 | [listen-to-customers](skills/en/listen-to-customers/SKILL.md) | What are their customers missing? | Sourced statements and the decision, or the refusal |
 

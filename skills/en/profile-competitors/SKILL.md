@@ -63,17 +63,17 @@ A price seen only on a third-party site or in a search summary, or with no clear
 
 ## 4. Test the difference
 
-For each difference the person claims, check whether a rival already promises the same, including on a paid plan. Write the result: **only your product promises it**, **[rival] promises it too** or **could not tell**. If a rival already promises it, say so at the start of the report.
+For each difference the person claims, check whether a rival already promises the same, including on a paid plan. Write the result: **only your product promises it**, **[rival] promises it too**, **[rival] promises something close** (say what differs) or **could not tell**. If a rival already promises it, say so at the start of the report.
 
 ## 5. Compare real cost
 
 List prices mislead when one charges monthly and another charges per sale. Calculate two scenarios, a customer starting out and one at the top of the case's range, showing assumptions and math:
 
-- **Subscription or fee per sale:** monthly cost. If there are sales, compare with the same payout time, because getting the money sooner also costs.
+- **Subscription or fee per sale:** monthly cost. If there are sales, compare them as if the money arrived on the same day, because getting paid sooner also costs.
 - **Course, project or program with an end date:** total cost, never just the installment.
 - **Manual way:** hours spent, if there is a source or the person tells you.
 
-Usage assumptions can be yours, as long as they are labeled. Prices never: without one, write "cannot be calculated".
+Use the volumes in the case. If there are none, usage assumptions can be yours, as long as they are labeled. If a plan limit changes the math, say from what volume. Prices never: without one, write "cannot be calculated".
 
 ## 6. Deliver
 
@@ -103,8 +103,14 @@ Date: [yyyy-mm-dd] · Decision: [validate, position or build]
 **Interpretation:** [readings, with their basis]
 **Not found:** [gaps and where you looked]
 
+## Manual way
+[Steps, hours, cost and what goes wrong, with a source.]
+
 ## Math
 [Assumptions and calculation.]
+
+## Left out
+[Rivals not profiled and why.]
 ```
 
 Strengths and weaknesses need a source. Without one, write "no evidence". Also point out where a rival is better than the person's product.

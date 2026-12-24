@@ -61,7 +61,7 @@ Preço visto só em site de terceiros ou em resumo de busca, ou sem período cla
 
 ## 4. Teste a diferença
 
-Para cada diferença que a pessoa diz ter, procure se algum rival já promete o mesmo, inclusive em plano pago. Escreva o resultado: **só o seu produto promete**, **[rival] também promete** ou **não deu para saber**. Se um rival já promete, diga isso logo no início do relatório.
+Para cada diferença que a pessoa diz ter, procure se algum rival já promete o mesmo, inclusive em plano pago. Escreva o resultado: **só o seu produto promete**, **[rival] também promete**, **[rival] promete algo parecido** (diga o que muda) ou **não deu para saber**. Se um rival já promete, diga isso logo no início do relatório.
 
 ## 5. Compare pelo custo real
 
@@ -71,7 +71,7 @@ Preço de tabela engana quando um cobra por mês e outro por venda. Calcule dois
 - **Curso, projeto ou programa com fim:** custo total, nunca só a parcela.
 - **Jeito manual:** horas gastas, se houver fonte ou se a pessoa informar.
 
-Premissa de uso pode ser sua, desde que marcada. Preço, nunca: sem ele, escreva "não dá para calcular".
+Use os volumes do caso. Se não houver, a premissa de uso pode ser sua, desde que marcada. Se um limite de plano mudar a conta, diga a partir de que volume. Preço, nunca: sem ele, escreva "não dá para calcular".
 
 ## 6. Entregue
 
@@ -101,8 +101,14 @@ Data: [dd/mm/aaaa] · Decisão: [validar, posicionar ou construir]
 **Interpretação:** [leituras, com a base]
 **Não encontrado:** [lacunas e onde procurou]
 
+## Jeito manual
+[Passos, horas, custo e o que dá errado, com fonte.]
+
 ## Contas
 [Premissas e cálculo.]
+
+## Ficaram fora
+[Rivais não fichados e o motivo.]
 ```
 
 Ponto forte e ponto fraco pedem fonte. Sem ela, escreva "sem evidência". Aponte também onde o rival é melhor que o produto da pessoa.

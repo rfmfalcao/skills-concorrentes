@@ -48,7 +48,7 @@ For each statement, keep: a short passage, link, date, type of source and who th
 - **Quotation marks** only after checking the passage in the page's original text, or when the person pasted the text. Automatic readers summarize and swap words.
 - **Without that check**, use your own words, no quotation marks, and mark it "paraphrase". It counts toward the bar if you opened the page.
 - **Search summaries** do not count toward the bar.
-- **Only count people who make the buying decision** in this case. On Hotmart, for example, the course creator counts and the student does not. It is enough that the content shows they use the product for their own business or task. If you cannot tell even that, do not count them. Unknown company size goes under "Limits".
+- **Only count people who make the buying decision** in this case. On Hotmart, for example, the course creator counts and the student does not. If the product is made only for buyers, count every usage complaint, even a short one, unless something suggests otherwise. If it serves both sides, count only when the text shows which side the person is on. Unknown company size goes under "Limits".
 - Do not copy names, phone numbers, emails or order numbers. A link to the product's general page is fine. If it leads straight to an identified person's statement, cite only the site and date.
 - Leave out anyone who works for the reviewed company or for the review site.
 - The same person in two places counts once.
@@ -60,13 +60,13 @@ Name each group after what the person wants to achieve, not after the feature. "
 
 Give each group a strength:
 
-- **Repeated:** 5 or more people with a complaint or gap, in 2 or more types of source, with at least 2 people in the second. At least 3 spoke in the last 24 months; older ones only help reach the 5.
+- **Repeated:** 5 or more people with a complaint or gap, in 2 or more types of source, with at least 2 people in the second type. At least 3 spoke in the last 24 months; older ones only help reach the 5.
 - **Concentrated:** 5 or more people, but one of the other conditions is missing.
 - **Isolated:** 1 to 4 people.
 
 Praise goes in a separate list: it shows what is already solved, not what is missing. Generic praise ("great app!") goes in neither.
 
-Group statements by the result the person wants, not by the cause of the defect. "The reminder does not arrive" and "I have to send them one by one" are the same need: customers get reminded without extra work. "I want reports" and "I want to collect payments" are two. A person can appear in two groups if they spoke about both. Explain in one line why you grouped them.
+Group statements by the result the person wants, not by the cause of the defect. "The reminder does not arrive" and "I have to send them one by one" are the same need: customers get reminded without extra work. "I can't tell if the customer saw it" and "I can't tell if they approved it" are also one: knowing the customer's answer. "I want reports" and "I want to collect payments" are two. A person can appear in two groups if they spoke about both. Explain in one line why you grouped them.
 
 Count only what you read. If you stopped at 20 reviews, write "7 of the 20 read", never a percentage of all customers.
 
@@ -96,7 +96,7 @@ Date: [yyyy-mm-dd] · Product: [name] · Decision: [validate, position or build]
 ## What customers want
 ### [Need]
 Strength: [repeated, concentrated or isolated], [n] people in [sources], [n] in the last 24 months
-> "[checked quote]" or [paraphrase, no quotation marks] ([source, date](link))
+> "[checked quote]" or [paraphrase, no quotation marks] ([source, date](link), or just site, product and date if the statement was pasted)
 Reading: [your interpretation]
 
 ## What already works well
