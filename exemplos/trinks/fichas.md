@@ -12,7 +12,7 @@ Lembrete ao cliente já é anunciado pelos três rivais, então confirmar horár
 | Preço de entrada | Não definido | R$ 76 ou R$ 110, de 1 a 2 profissionais. A leitura não deixou claro qual é o anual e qual é o mensal | R$ 22,90 no individual, período **a confirmar** | R$ 19,90 por mês | Sem mensalidade |
 | Custo para o cliente típico | Não dá para calcular | Não dá para calcular | R$ 22,90, se for mensal: **a confirmar** | Não dá para calcular | Não dá para calcular |
 | Ponto forte | Sem evidência | Lembrete por WhatsApp, SMS ou e-mail | Preço de entrada e nota 4,9 em 23 mil classificações | Preço de entrada e nota 4,9 em 16 mil classificações | Junta agenda, atendimento e financeiro no mesmo lugar |
-| Ponto fraco | Ainda não existe | Mensagens por WhatsApp e lembretes são item adicional, sem preço público | Uma pessoa disse, em 2024, que saiu por falta de lembrete automático | Algumas formas de envio podem ter custo extra | Clientes que não desmarcam e agenda desatualizada |
+| Ponto fraco | Ainda não existe | Mensagens por WhatsApp e lembretes são item adicional, sem preço público | O lembrete não sai sozinho, segundo avaliações de 2025 e 2026 | Algumas formas de envio podem ter custo extra. Uma avaliação de 2026 diz que as mensagens não são automáticas | Clientes que não desmarcam e agenda desatualizada |
 
 **Onde os rivais são melhores que a ideia:** todos já existem e têm preço publicado para o salão pequeno, e os dois apps têm milhares de classificações.
 
@@ -36,9 +36,9 @@ Lembrete ao cliente já é anunciado pelos três rivais, então confirmar horár
 - Compras no app: individual por R$ 22,90 e R$ 199,90; empresarial para 3 usuários por R$ 22,90; para 6 usuários por R$ 29,90 e R$ 219,90.
 - A descrição cita integração com WhatsApp e envio de lembretes e mensagens de confirmação.
 
-**Interpretação:** os valores menores parecem mensais e os maiores, anuais. A página não diz. A descrição não esclarece se o lembrete sai sozinho ou se a pessoa precisa enviar cada um; a avaliação de 2024 indica que, naquela data, não saía sozinho.
+**Interpretação:** os valores menores parecem mensais e os maiores, anuais. A página não diz. A descrição não esclarece se o lembrete sai sozinho ou se a pessoa precisa enviar cada um; as avaliações no Google Play até 05/12/2026 indicam que não sai sozinho.
 
-**Não encontrado:** situação atual do lembrete automático (App Store); site oficial com planos (busca). A página do Google Play abriu sem conteúdo legível.
+**Não encontrado:** site oficial com planos (busca).
 
 ## Tua Agenda: Para Profissionais
 **Visto na [App Store Brasil](https://apps.apple.com/BR/app/id1450752252) (24/12/2026):**

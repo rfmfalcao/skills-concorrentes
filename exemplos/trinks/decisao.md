@@ -1,75 +1,84 @@
-# Ainda não dá para decidir
+# Seguir: vale o próximo teste, com um lembrete que sai sozinho pelo WhatsApp
 Data: 24/12/2026 · Produto: app de agenda para salões pequenos · Decisão: validar
 
 ## Por quê
-1. **Faltam vozes de donos de salão.** Só 3 avaliações lidas falam de avisos a clientes, todas em lojas de apps. A régua pede 5 pessoas em 2 tipos de fonte.
-2. **O problema existe, mas o melhor registro é antigo.** O Sebrae-SP lista faltas e atrasos entre os desafios do setor, com coleta de 2015 e 2016 ([p. 22 e 27](https://datasebrae.com.br/wp-content/uploads/2020/09/Pesquisa-setor-beleza-est%C3%A9tica_SP.pdf)).
-3. **Já há oferta barata, sem prova de que resolve.** O [Tua Agenda](https://apps.apple.com/BR/app/id1450752252) anuncia lembrete automático por R$ 19,90 ao mês, mas nenhuma das 4 avaliações exibidas comenta esse ponto.
+1. **O pedido se repete.** 13 pessoas dizem que falta avisar a cliente sem mandar mensagem uma a uma, 10 delas nos últimos 24 meses. A maioria usa o [Minha Agenda](https://play.google.com/store/apps/details?id=com.minhaagenda&hl=pt_BR&gl=BR).
+2. **Há quem já gaste com isso.** Uma pessoa contratou um desenvolvedor para criar o aviso no WhatsApp ([comentário no YouTube](https://www.youtube.com/watch?v=CN19kMIq9uw)). Outra calcula até meia hora para avisar 200 clientes.
+3. **Dois rivais falham nesse ponto, segundo clientes:** Minha Agenda e [Tua Agenda](https://play.google.com/store/apps/details?id=com.tuaagenda&hl=pt_BR&gl=BR).
+
+**Cuidado:** o lembrete sozinho não é uma diferença. Trinks e Tua Agenda já o anunciam ([fichas](fichas.md)). E duas pessoas contam que a cliente confirma e mesmo assim não aparece.
 
 ## Régua
 | Exigência | Encontrado | Resultado |
 |---|---|---|
+| Ao menos 20 falas lidas | Mais de 400, em lojas de apps e no YouTube | Passou |
 | 1. Três alternativas confirmadas, uma delas manual ou "não resolver" | Trinks, Minha Agenda, Tua Agenda e Booksy, mais caderno com WhatsApp | Passou |
-| 2. Uma necessidade repetida, ligada ao problema | 3 pessoas, em 1 tipo de fonte, nenhuma nos últimos 24 meses. O Sebrae-SP aponta na mesma direção, mas não soma pessoas | **Não passou** |
-| 3. Prova de que já se gasta dinheiro ou tempo com isso | 1 relato: uma pessoa saiu de um app por falta de lembrete automático. O Sebrae-SP cita as faltas, mas não mede gasto | **Não passou** |
-
-Por isso não há recomendação de seguir, mudar ou parar.
+| 2. Uma necessidade repetida, ligada ao problema | 13 pessoas: 11 em lojas de apps e 2 no YouTube. 10 nos últimos 24 meses | Passou, no limite: a segunda fonte tem o mínimo de 2 |
+| 3. Prova de que já se gasta dinheiro ou tempo com isso | 3 relatos: contratou um desenvolvedor, gasta até meia hora por rodada de avisos, trocou de app | Passou |
+| Seguir: ao menos 2 alternativas fichadas falham | Minha Agenda (9 pessoas) e Tua Agenda (1 pessoa) | Passou |
 
 ## O que os clientes querem
-### Fazer a cliente lembrar do horário sem ter de avisar uma a uma
-Força: isolada, 3 pessoas em lojas de apps (App Store). São 3 das 12 avaliações lidas: 4 do Minha Agenda, 4 do Tua Agenda e 4 do Booksy Biz.
+### Avisar a cliente do horário sem mandar mensagem uma a uma
+Força: **repetida**, 13 pessoas: 8 no Google Play, 3 na App Store e 2 no YouTube. 10 nos últimos 24 meses.
 
-> "só tem um problema que me fez sair dele, não manda lembrete automático." ([App Store, Minha Agenda, 31/07/2024](https://apps.apple.com/br/app/id1485713642))
+Sobre o Minha Agenda:
+> "pra ficar perfeito falta somente o disparo automático de confirmação de agendamento para o cliente, nem que fosse somente um lembrete." (Google Play, 05/12/2026)
 
-As outras duas, em paráfrase:
-- Pedido ligado ao envio de mensagens automáticas a clientes com 1 dia de antecedência ([App Store, Minha Agenda, 01/02/2023](https://apps.apple.com/br/app/id1485713642)).
-- Queixa de que o app avisa por e-mail e SMS, que as clientes costumam ignorar ([App Store, Booksy Biz, 12/07/2024](https://apps.apple.com/BR/app/id725335996)).
+> "poderia ter a opção de envio de mensagem de confirmação automático." (Google Play, 12/11/2026)
 
-Leitura: o canal e o envio automático parecem importar. Nenhuma das três fala em faltas de forma direta, e as três têm mais de 12 meses.
+> "só falta o envio de confirmação automático ao cliente" (Google Play, 22/07/2026)
 
-### Gastar menos tempo marcando horário por mensagem
-Força: nenhuma fala encontrada. Continua como hipótese da pessoa.
+> "eu vou ter que abrir a agenda e mandar pra 200 clientes logo mais, isso da 200 cliques, da meia hora acho" (Google Play, 01/08/2025)
+
+> "App perfeito, única função que faltam é enviar automaticamente lembrete para clientes" (YouTube, há 1 ano)
+
+Sobre o Tua Agenda:
+> "as mensagens não são automáticas precisa entrar pra enviar por agendamento" (Google Play, 11/06/2026)
+
+Sobre o Booksy Biz:
+> "a opção de lembrete só e por email e SMS, não trabalha com whatsapp" (Google Play, 20/01/2026)
+
+Quem resolveu por conta própria:
+> "Eu Contratei um profissional que desenvolveu sistema que avisa meus clientes pelo WhatsApp" (YouTube, há 1 ano)
+
+As outras 5, em paráfrase: duas pedem o envio automático no Minha Agenda (Google Play, 16/07/2026 e 15/08/2026). As três da App Store são de 2023 e 2024: duas sobre o Minha Agenda e uma sobre o Booksy Biz.
+
+Leitura: juntei as 13 porque um aviso automático pelo WhatsApp atenderia todas. O Minha Agenda já prepara o texto, mas a pessoa ainda precisa enviar.
+
+### Não perder o horário de quem marca e não vem
+Força: **concentrada**, 12 pessoas, todas no YouTube. 6 nos últimos 24 meses.
+
+> "E quando a cliente confirma um dia antes e no dia não vem? Já aconteceu..." (YouTube, há 4 meses)
+
+> "as vezes tenho que pagar até uber porque fico esperando. E agora decidir cobrar o sinal de agendamento" (YouTube, há 1 ano)
+
+Leitura: é a dor por trás do lembrete, mas ele não resolve tudo. Entre essas pessoas, a saída mais citada é cobrar sinal ou só agendar com pagamento antecipado.
+
+## O que já funciona bem
+- **Minha Agenda:** organização, facilidade e preço. Uma pessoa elogia até o lembrete com texto pronto (Google Play, 13/06/2026).
+- **Tua Agenda:** a cliente marca sozinha pelo link, e o preço é elogiado.
+- **Booksy Biz:** as clientes gostam de agendar pelo app. O preço é a queixa comum.
 
 ## Por que trocam
-- **O que empurra para fora:** um caso, a falta de lembrete automático no Minha Agenda, em 2024.
-- **O que puxa para outro:** nada encontrado. A busca por quem trocou ou cancelou o Trinks não trouxe relatos.
-- **Elogios:** as avaliações positivas lidas são genéricas ou tratam de organização da agenda. Nenhuma diz que as faltas diminuíram.
+- **O que empurra para fora:** a falta de lembrete automático fez uma pessoa sair do Minha Agenda, em 2024.
+- **O que puxa para outro:** em 2026, uma pessoa que usa o Minha Agenda há anos contou que achou outro sistema, com menos recursos, que envia as mensagens sozinho pelo WhatsApp dela.
 
 ## Próximo passo
-### O que já dá para afirmar
-- Há pelo menos quatro apps ou sistemas ativos no Brasil para esse público, com preços de entrada publicados ([mapa](mapa.md)).
-- Trinks e Tua Agenda anunciam lembrete automático ao cliente ([fichas](fichas.md)).
-- Faltas sem aviso já apareciam como problema do setor em São Paulo em 2015 e 2016.
+**O teste, antes de programar:** durante 3 semanas, enviar à mão os lembretes de 5 salões com 1 a 3 profissionais. Na primeira semana, só anotar as faltas. Nas outras duas, avisar todas as clientes na véspera. No fim, cobrar R$ 20 para continuar.
 
-### O que falta
-- **Necessidade repetida:** 5 pessoas em 2 tipos de fonte, com 3 falas dos últimos 24 meses.
-- **Prova de gasto:** mais 1 relato de quem gasta tempo ou dinheiro com faltas.
+**Resultado esperado, até 31/01/2027:** 3 dos 5 salões pagam. Essa meta é uma proposta, não um resultado da pesquisa.
 
-### Ações, da mais rápida para a mais lenta
-1. **Copiar e colar 30 avaliações do Google Play**, de Minha Agenda, Tua Agenda e Booksy Biz, em ordem de data e sem nomes. Destrava parte da necessidade repetida. Basta achar 3 pessoas novas e recentes; o segundo tipo de fonte vem da ação 2.
-2. **Conversar com 5 donas ou donos de salão com 1 a 3 profissionais.** Destrava a necessidade repetida e a prova de gasto. Basta que 3 contem uma falta recente e o que fizeram para evitar outra.
-3. **Pedir a 3 dessas pessoas que anotem uma semana de agenda:** faltas, minutos gastos marcando horário e valor perdido. Fecha a prova de gasto. Basta ter os três números de cada uma.
-
-### Perguntas para a conversa
-1. Me conta a última vez que uma cliente marcou e não apareceu.
-2. O que você fez naquele horário e depois com aquela cliente?
-3. Como você marcou os horários de ontem? O que deu mais trabalho?
-4. Você já usou algum app, lembrete ou sinal para evitar faltas? O que aconteceu?
-5. No último mês, quanto você perdeu com faltas e quanto tempo gastou marcando horário?
+**O que faria mudar de ideia:**
+- Os salões gostam, mas não pagam: o lembrete é um recurso, não um produto.
+- As faltas não caem: testar a cobrança de sinal antes do lembrete.
+- O Minha Agenda lança o envio automático: a principal brecha se fecha.
 
 ## Limites
-- **Não abriram:** Reclame Aqui e Capterra (acesso bloqueado); Salão99 na App Store (página não encontrada); um estudo acadêmico do Centro Paula Souza (falha de conexão). O Google Play abriu sem conteúdo legível.
-- **Conversa aberta:** as buscas por relatos no Reddit, YouTube e Instagram não trouxeram falas de profissionais.
-- **Período:** as três falas são de 2023 e 2024. O estudo do Sebrae-SP tem cerca de dez anos e cobre só o estado de São Paulo.
-- **Distorção:** a App Store exibe poucas avaliações por app e não mostra como as escolhe. As classificações dos apps incluem profissões fora da beleza.
-- **Leitura:** as páginas foram lidas por uma ferramenta que pode resumir. A única fala entre aspas foi pedida duas vezes, a segunda letra por letra; não foi comparada com a página na tela.
-
-## Buscas de voz do cliente
-1. Trinks Reclame Aqui reclamações sistema salão
-2. cabeleireira manicure relato cliente marca e não aparece agenda WhatsApp perco tempo respondendo fórum reddit
-3. "troquei" OR "cancelei" Trinks sistema salão por outro aplicativo Avec Booksy AppBarber opinião dono de salão
-4. Booksy Biz app avaliações profissionais Brasil lembrete WhatsApp faltas reclamação
-5. reddit brasil salão de beleza manicure clientes faltam sem avisar "cliente" sinal agenda desabafo
-6. matéria manicures cabeleireiras contam prejuízo clientes que faltam sem avisar "não aparece" salão entrevista
-7. Trinks app para profissionais App Store Google Play avaliações salão agenda lembrete WhatsApp cobrança
-8. nail designer "clientes que faltam" OU "cliente furou" relato comentários YouTube Instagram cobrar sinal manicure experiência
+- **O que foi lido:** as 100 avaliações mais recentes de cada app no Google Play (Trinks Profissional, Minha Agenda, Tua Agenda e Booksy Biz), 12 da App Store e comentários de 42 vídeos do YouTube. Avaliações muito curtas e parte dos comentários passaram só por um filtro de palavras.
+- **Amostra:** a fala de 01/08/2025 veio de uma leitura anterior, na ordem "mais relevantes". Sem ela, são 12 pessoas e o resultado não muda.
+- **Segunda fonte no mínimo:** a primeira rodada no YouTube trouxe 1 pessoa; a segunda, feita para completar, trouxe a outra. Um dos dois comentários não informa a profissão. Sem qualquer um deles, a régua não passaria.
+- **Volume:** a leitura passou do limite de 12 buscas e 15 páginas da skill.
+- **Trinks:** nenhuma das 100 avaliações recentes fala de lembrete. As queixas são de lentidão e erros.
+- **Porte:** quase ninguém informa o tamanho do salão. Parte das pessoas pode ser de barbearias e de outras áreas.
+- **Links:** levam à página do app ou do vídeo, não à fala de cada pessoa. O YouTube mostra datas aproximadas.
+- **Não abriram:** Reclame Aqui e Capterra.

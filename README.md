@@ -38,9 +38,9 @@ Empresas e fontes reais, lidas em 24/12/2026. O produto de cada caso é inventad
 |---|---|---|
 | [Conta Azul](exemplos/conta-azul/decisao.md) | Construir | Recusou: nenhuma necessidade se repetiu o bastante |
 | [Hotmart](exemplos/hotmart/decisao.md) | Posicionar | Recusou: rivais já prometem as diferenças declaradas |
-| [Trinks](exemplos/trinks/decisao.md) | Validar | Recusou: poucas falas, todas antigas |
+| [Trinks](exemplos/trinks/decisao.md) | Validar | Decidiu: seguir para o próximo teste. 13 pessoas pedem um lembrete que saia sozinho |
 
-Os três pararam na recusa porque rodaram sem avaliações coladas. Preços mudam: confira nos links antes de usar.
+A Trinks também parou na recusa na primeira rodada, só com busca. Decidiu depois da leitura de avaliações do Google Play e de comentários do YouTube num navegador. As outras duas ainda não passaram por essa etapa. Preços mudam: confira nos links antes de usar.
 
 ## Limites
 

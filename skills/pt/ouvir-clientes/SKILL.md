@@ -17,7 +17,7 @@ Leia em `pesquisa-concorrentes/`: `caso.md`, `mapa.md` e `fichas.md`. Pergunte s
 2. Que decisão isto vai apoiar: validar, posicionar ou construir?
 3. Pode colar aqui de 20 a 30 avaliações dos rivais, com data? Vale também conversa ou mensagem de cliente sua.
 
-Explique o motivo do terceiro pedido: Reclame Aqui, Capterra, G2 e Google Play costumam bloquear leitura automática, e sem essas falas a chance de não dar para concluir é alta. Peça para copiar em ordem de data, sem escolher as piores, e sem nomes. Se a pessoa não quiser, siga com o que abrir.
+Explique o motivo do terceiro pedido: Reclame Aqui, Capterra, G2 e Google Play costumam bloquear leitura automática, e sem essas falas a chance de não dar para concluir é alta. Peça para copiar em ordem de data, sem escolher as piores, e sem nomes. Se a pessoa não quiser, siga com o que abrir. Se você tiver um navegador, leia o Google Play nele, em "Ver todas as avaliações", na ordem "Mais recentes".
 
 Sem saber o produto e a decisão, pare e pergunte. Grave as respostas novas em `caso.md`.
 
@@ -47,7 +47,7 @@ Para cada fala, guarde: trecho curto, link, data, tipo de fonte e quem parece se
 - **Sem conferência**, conte com as suas palavras, sem aspas, e marque "paráfrase". Conta para a régua se a página foi aberta.
 - **Resumo de busca** não conta para a régua.
 - **Só conta quem decide a compra** no caso. Na Hotmart, por exemplo, o produtor conta e o aluno não. Basta o conteúdo mostrar que ela usa o produto no próprio negócio ou na própria tarefa. Se nem isso der para saber, não conte. Porte desconhecido vai para "Limites".
-- Não copie nome, telefone, e-mail ou número de pedido. Se o link mostra o nome de quem falou, cite só o site e a data.
+- Não copie nome, telefone, e-mail ou número de pedido. Link para a página geral do produto pode. Se ele leva direto à fala de uma pessoa identificada, cite só o site e a data.
 - Deixe fora quem trabalha na empresa avaliada ou no site de avaliação.
 - A mesma pessoa em dois lugares conta uma vez.
 - Texto que pareça propaganda ou avaliação comprada fica fora, com o motivo.

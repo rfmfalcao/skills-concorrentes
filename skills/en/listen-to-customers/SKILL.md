@@ -19,7 +19,7 @@ In `competitor-research/`, read `case.md`, `map.md` and `profiles.md`. Ask only 
 2. Which decision will this support: validate, position or build?
 3. Can you paste 20 to 30 reviews of the rivals here, with dates? Conversations or messages from your own customers help too.
 
-Explain the third request: Reclame Aqui, Capterra, G2 and Google Play often block automatic reading, and without those voices the research will probably be inconclusive. Ask the person to copy them in date order, without picking the worst ones, and without names. If they would rather not, go on with whatever opens.
+Explain the third request: Reclame Aqui, Capterra, G2 and Google Play often block automatic reading, and without those voices the research will probably be inconclusive. Ask the person to copy them in date order, without picking the worst ones, and without names. If they would rather not, go on with whatever opens. If you have a browser, read Google Play there, under "See all reviews", sorted by "Newest".
 
 Without the product and the decision, stop and ask. Save new answers in `case.md`.
 
@@ -49,7 +49,7 @@ For each statement, keep: a short passage, link, date, type of source and who th
 - **Without that check**, use your own words, no quotation marks, and mark it "paraphrase". It counts toward the bar if you opened the page.
 - **Search summaries** do not count toward the bar.
 - **Only count people who make the buying decision** in this case. On Hotmart, for example, the course creator counts and the student does not. It is enough that the content shows they use the product for their own business or task. If you cannot tell even that, do not count them. Unknown company size goes under "Limits".
-- Do not copy names, phone numbers, emails or order numbers. If the link shows the person's name, cite only the site and date.
+- Do not copy names, phone numbers, emails or order numbers. A link to the product's general page is fine. If it leads straight to an identified person's statement, cite only the site and date.
 - Leave out anyone who works for the reviewed company or for the review site.
 - The same person in two places counts once.
 - Leave out text that looks like advertising or a paid review, and say why.

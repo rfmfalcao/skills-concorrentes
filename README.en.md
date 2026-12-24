@@ -38,9 +38,9 @@ Real companies and sources, read on 2026-12-24. The product in each case is made
 |---|---|---|
 | [Conta Azul](exemplos/conta-azul/decisao.md) (finance software) | Build | Refused: no need was repeated enough |
 | [Hotmart](exemplos/hotmart/decisao.md) (course sales) | Position | Refused: rivals already promise the claimed differences |
-| [Trinks](exemplos/trinks/decisao.md) (salon scheduling) | Validate | Refused: few statements, all of them old |
+| [Trinks](exemplos/trinks/decisao.md) (salon scheduling) | Validate | Decided: go to the next test. 13 people ask for a reminder that sends itself |
 
-All three ended in a refusal because they ran without pasted reviews. Prices change: check the links before using them.
+Trinks also ended in a refusal on its first run, with search alone. It reached a decision after reading Google Play reviews and YouTube comments in a browser. The other two have not gone through that step yet. Prices change: check the links before using them.
 
 ## Limits
 
